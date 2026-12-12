@@ -516,7 +516,10 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "GND": "rgb(253, 255, 137)",
+      "VDD": "rgb(255, 240, 0)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": []
   },
@@ -648,7 +651,7 @@
         "uuid": "68c66094-74b6-46d1-a809-3b9a15130d76"
       }
     ],
-    "used_designators": "SW1-65,#PWR3-131,D1-129,R1,S1",
+    "used_designators": "H1-4,D130-131,#PWR132-135",
     "variants": []
   },
   "sheets": [

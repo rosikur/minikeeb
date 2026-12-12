@@ -1366,6 +1366,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_marbastlib-choc:choc_stab"
 			(pin_names
 				(offset 1.016)
@@ -2955,10 +3054,6 @@
 		(uuid "2d5b5119-b774-483c-931c-d5d7c4534f40")
 	)
 	(no_connect
-		(at 210.82 208.28)
-		(uuid "2d7f2e7b-a66c-41ee-97ac-95182691a39d")
-	)
-	(no_connect
 		(at 101.6 372.11)
 		(uuid "485385e7-cc8b-418a-b807-29653cced82b")
 	)
@@ -2985,6 +3080,10 @@
 	(no_connect
 		(at 101.6 379.73)
 		(uuid "defb14ee-18bf-466b-9d48-371a18bb02bb")
+	)
+	(no_connect
+		(at 210.82 241.3)
+		(uuid "e983b3c7-50fd-4cbc-ab03-102f9d7d33d2")
 	)
 	(no_connect
 		(at 83.82 326.39)
@@ -3556,6 +3655,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 217.17) (xy 200.66 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae9da92-cb7b-4cf0-9058-ecf69e79304b")
+	)
+	(wire
+		(pts
 			(xy 196.85 111.76) (xy 196.85 110.49)
 		)
 		(stroke
@@ -3603,6 +3712,16 @@
 			(type default)
 		)
 		(uuid "1c65701b-1d18-4c99-a429-9f56fa2d0784")
+	)
+	(wire
+		(pts
+			(xy 203.2 233.68) (xy 200.66 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c856478-7d28-4828-bc7d-b06b26b8a1c4")
 	)
 	(wire
 		(pts
@@ -4526,6 +4645,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 208.28) (xy 210.82 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "464f7dff-3a4b-4b6d-ad36-f44a7e1b687f")
+	)
+	(wire
+		(pts
 			(xy 180.34 101.6) (xy 196.85 101.6)
 		)
 		(stroke
@@ -4593,6 +4722,16 @@
 			(type default)
 		)
 		(uuid "479a5081-3e6b-4b9f-8c58-cbd9ce73ca40")
+	)
+	(wire
+		(pts
+			(xy 210.82 224.79) (xy 210.82 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48752fa4-4dec-4cb8-8558-3f170a06dddd")
 	)
 	(wire
 		(pts
@@ -5736,6 +5875,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 233.68) (xy 200.66 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7534aad6-2e21-4d95-84eb-21a855a931ed")
+	)
+	(wire
+		(pts
 			(xy 210.82 175.26) (xy 210.82 176.53)
 		)
 		(stroke
@@ -5743,6 +5892,16 @@
 			(type default)
 		)
 		(uuid "75c63e60-c1fa-4efc-8028-04ae6770930f")
+	)
+	(wire
+		(pts
+			(xy 218.44 217.17) (xy 220.98 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76a505af-be0a-4409-8836-35481b274147")
 	)
 	(wire
 		(pts
@@ -6323,6 +6482,16 @@
 			(type default)
 		)
 		(uuid "9313e133-5f97-4fce-ad26-446ea9ab03f4")
+	)
+	(wire
+		(pts
+			(xy 220.98 232.41) (xy 220.98 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93c73e53-a35a-4c1e-9bed-da849e3a023a")
 	)
 	(wire
 		(pts
@@ -6946,6 +7115,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 217.17) (xy 200.66 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad664c27-9fec-4cea-a1e0-6e6f5cbc4cf7")
+	)
+	(wire
+		(pts
 			(xy 114.3 35.56) (xy 114.3 34.29)
 		)
 		(stroke
@@ -6983,6 +7162,16 @@
 			(type default)
 		)
 		(uuid "ae9255aa-7a8d-4bbc-b35f-a0a4a6de0be0")
+	)
+	(wire
+		(pts
+			(xy 220.98 215.9) (xy 220.98 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aed151b3-d96d-4253-9515-96bd07a4d0aa")
 	)
 	(wire
 		(pts
@@ -8653,6 +8842,16 @@
 			(type default)
 		)
 		(uuid "f62abc08-64ee-4f65-8847-e1a53a0d5260")
+	)
+	(wire
+		(pts
+			(xy 218.44 233.68) (xy 220.98 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f87e1234-9d53-4b40-b062-842d66b8cdd5")
 	)
 	(wire
 		(pts
@@ -10606,6 +10805,160 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0906665d-3a0f-4711-a45e-3b98e862a7b9")
+		(property "Reference" "#PWR0132"
+			(at 200.66 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8030ad9-5cf7-40f4-a0ae-4a3512a879f3")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "#PWR0132")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 165.1 342.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09d9be7d-802b-48c6-9fa5-50d848f25948")
+		(property "Reference" "H3"
+			(at 167.64 341.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 167.64 344.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
+			(at 165.1 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 165.1 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -13018,6 +13371,95 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 210.82 217.17 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1cbf2c03-1dbc-4315-8e7c-9da66bbbf859")
+		(property "Reference" "D130"
+			(at 219.71 208.534 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 219.71 211.0741 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+			(at 203.2 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 201.295 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 210.82 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "64e95759-fd6b-4c74-932c-68711c80d58d")
+		)
+		(pin "3"
+			(uuid "1985138d-db3f-4bda-b49b-2a0fcff002b6")
+		)
+		(pin "1"
+			(uuid "2261733e-f389-4b1d-874d-fa4821bdf0c5")
+		)
+		(pin "4"
+			(uuid "41030265-8049-40c9-bb0b-524393cf31f9")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "D130")
 					(unit 1)
 				)
 			)
@@ -16439,6 +16881,83 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
+		(at 220.98 232.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a5b1bec-2fa0-4265-8bfc-77ef16373ff8")
+		(property "Reference" "#PWR0135"
+			(at 220.98 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 219.202 232.156 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 220.98 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14c22b03-d74d-478e-a8e7-6cc4f1afe018")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "#PWR0135")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
 		(at 120.65 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -17302,6 +17821,82 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "SW54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 139.7 342.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3fefd9ef-93f4-43bb-a7c8-625b906724f9")
+		(property "Reference" "H1"
+			(at 142.24 341.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 142.24 344.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
+			(at 139.7 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 139.7 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -19953,6 +20548,84 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "SW10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c5b8062-536b-4e35-aad2-d2451c1bba08")
+		(property "Reference" "#PWR0134"
+			(at 200.66 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c8bf832-9ba5-45ee-b5b3-9a26594f7c7a")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -25065,6 +25738,95 @@
 		)
 	)
 	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 210.82 233.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94d60a07-8cc8-41c9-b265-6e22c6d984e4")
+		(property "Reference" "D131"
+			(at 219.71 225.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 219.71 227.5841 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+			(at 203.2 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 201.295 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 210.82 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fcf71306-8a72-4794-9015-fd6b2fbb6cd6")
+		)
+		(pin "3"
+			(uuid "702c31b7-f212-41dc-bf2e-32fb384c1547")
+		)
+		(pin "1"
+			(uuid "d95598d1-e9ca-499b-b659-3de59f923601")
+		)
+		(pin "4"
+			(uuid "375d3361-b504-4348-9134-4245261e8a58")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "D131")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VDD")
 		(at 67.31 248.92 0)
 		(unit 1)
@@ -29444,6 +30206,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 139.7 355.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aed3d861-b6e8-46a9-bc4f-0dc05f740dc5")
+		(property "Reference" "H2"
+			(at 142.24 354.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 142.24 356.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
+			(at 139.7 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 139.7 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 176.53 110.49 0)
 		(unit 1)
@@ -31585,6 +32423,83 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "D90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 220.98 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4b1a8f2-0236-42ea-b3a0-8260f14d603f")
+		(property "Reference" "#PWR0133"
+			(at 220.98 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 219.202 215.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 220.98 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e34c4b5-e557-41a1-b7b9-1e63648a1698")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -36860,6 +37775,82 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "D46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 165.1 355.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fbacd3e8-0037-4e0f-a47f-120e291e26bb")
+		(property "Reference" "H4"
+			(at 167.64 354.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 167.64 356.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
+			(at 165.1 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 165.1 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "H4")
 					(unit 1)
 				)
 			)
