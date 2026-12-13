@@ -1,0 +1,12 @@
+# KiCad local history and restore backups
+**/.history/
+**/_restore_backup_*/
+**/*-backups/
+**/_autosave*/
+
+# KiCad temporary and backup files
+**/*.lck
+**/*-bak
+**/*.kicad_pcb-bak
+**/*.kicad_sch-bak
+fp-info-cache
