@@ -1496,7 +1496,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+			(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2504,16 +2504,16 @@
 		(uuid "93f5c807-be8f-4b3a-b328-5a188da0f728")
 	)
 	(junction
-		(at 163.83 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94d7afa0-d448-48e6-84a5-5e399bfa6a39")
-	)
-	(junction
 		(at 219.71 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97d914a2-cb39-4ffc-9d0e-ba22790eff05")
+	)
+	(junction
+		(at 114.3 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99bcd341-d9a6-41bb-9e3c-fd74eb13ac1d")
 	)
 	(junction
 		(at 130.81 64.77)
@@ -2598,12 +2598,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b652a8b2-251f-451f-ac1f-2fa568224ba6")
-	)
-	(junction
-		(at 120.65 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b78475dd-3739-4793-85b8-cb7870197bcf")
 	)
 	(junction
 		(at 64.77 64.77)
@@ -2708,16 +2702,16 @@
 		(uuid "dd187492-4c0b-4cc8-9215-b51ed05417ca")
 	)
 	(junction
+		(at 163.83 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddb470b5-a787-4b77-bb38-958026319468")
+	)
+	(junction
 		(at 153.67 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ddee8327-28d7-49de-9ed4-412915b118bf")
-	)
-	(junction
-		(at 114.3 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ddf925d0-5d8c-440a-b02c-ca9fcba3f0f8")
 	)
 	(junction
 		(at 48.26 121.92)
@@ -2748,6 +2742,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e54a1624-6a52-43d4-9986-11670bd82a8d")
+	)
+	(junction
+		(at 137.16 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5502ec7-56dd-448b-aba6-aeeedab7e7d1")
 	)
 	(junction
 		(at 186.69 55.88)
@@ -3275,6 +3275,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 113.03) (xy 114.3 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11502ae0-5f06-4233-8f7b-a6811eef8866")
+	)
+	(wire
+		(pts
 			(xy 181.61 119.38) (xy 181.61 121.92)
 		)
 		(stroke
@@ -3362,6 +3372,16 @@
 			(type default)
 		)
 		(uuid "174d3308-c9cb-4e8f-8e4e-be13f1c8ea9e")
+	)
+	(wire
+		(pts
+			(xy 163.83 121.92) (xy 181.61 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179feb42-4a4c-4359-91f1-0fef645aea52")
 	)
 	(wire
 		(pts
@@ -3482,6 +3502,16 @@
 			(type default)
 		)
 		(uuid "1bde55fa-141f-446f-8bd3-c19e316a98b4")
+	)
+	(wire
+		(pts
+			(xy 120.65 74.93) (xy 120.65 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c1a6cd2-07eb-4804-b186-5b0d7d3885ad")
 	)
 	(wire
 		(pts
@@ -3662,6 +3692,16 @@
 			(type default)
 		)
 		(uuid "24981778-d762-4dab-a890-c08e1c5c688b")
+	)
+	(wire
+		(pts
+			(xy 163.83 119.38) (xy 163.83 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c4ced6-c860-4afa-8fd2-b1d2a55d467e")
 	)
 	(wire
 		(pts
@@ -3852,6 +3892,16 @@
 			(type default)
 		)
 		(uuid "2b77ae8f-e66b-4b0e-a264-2bdf18736678")
+	)
+	(wire
+		(pts
+			(xy 163.83 110.49) (xy 163.83 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd00102-435a-4724-b0e4-09387017602d")
 	)
 	(wire
 		(pts
@@ -4362,6 +4412,16 @@
 			(type default)
 		)
 		(uuid "437c8cf0-122d-424d-a264-d9470a0f0574")
+	)
+	(wire
+		(pts
+			(xy 137.16 92.71) (xy 137.16 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43dccae2-fba1-4eeb-a208-37f4f1c2f743")
 	)
 	(wire
 		(pts
@@ -5095,16 +5155,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 120.65) (xy 114.3 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f29fe2c-bd03-4a6c-b398-dfd509a32347")
-	)
-	(wire
-		(pts
 			(xy 163.83 167.64) (xy 166.37 167.64)
 		)
 		(stroke
@@ -5322,16 +5372,6 @@
 			(type default)
 		)
 		(uuid "68560d63-812e-438b-aadc-b3a211ac5565")
-	)
-	(wire
-		(pts
-			(xy 114.3 121.92) (xy 163.83 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68576bfe-d417-435b-99bf-cd2b445f8aa9")
 	)
 	(wire
 		(pts
@@ -6335,16 +6375,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 113.03) (xy 114.3 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94ca9c89-dd54-4bfb-847d-f27acb94dda3")
-	)
-	(wire
-		(pts
 			(xy 219.71 55.88) (xy 219.71 34.29)
 		)
 		(stroke
@@ -7135,16 +7165,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 119.38) (xy 163.83 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5417483-042d-4d6d-b54a-ea09f91d9f8c")
-	)
-	(wire
-		(pts
 			(xy 213.36 119.38) (xy 213.36 121.92)
 		)
 		(stroke
@@ -7262,16 +7282,6 @@
 			(type default)
 		)
 		(uuid "b97c073e-503a-4adf-999b-ddab39b7ba4f")
-	)
-	(wire
-		(pts
-			(xy 120.65 92.71) (xy 120.65 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9a548c2-a8da-40b0-9924-a046ea13f7dc")
 	)
 	(wire
 		(pts
@@ -7532,16 +7542,6 @@
 			(type default)
 		)
 		(uuid "c5a237c4-0457-4181-8cd0-b3c183c852e5")
-	)
-	(wire
-		(pts
-			(xy 163.83 121.92) (xy 181.61 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5b5ece9-f17d-4b20-98b8-50811a5dff42")
 	)
 	(wire
 		(pts
@@ -8035,6 +8035,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 121.92) (xy 163.83 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc7b0274-806d-40e9-967e-2618dbd910b3")
+	)
+	(wire
+		(pts
 			(xy 92.71 184.15) (xy 92.71 185.42)
 		)
 		(stroke
@@ -8295,13 +8305,13 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 74.93) (xy 120.65 92.71)
+			(xy 114.3 120.65) (xy 114.3 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5ef5129-392d-4fc1-923c-feaadea28a23")
+		(uuid "e594c5af-d491-4522-bae3-f15344076e0a")
 	)
 	(wire
 		(pts
@@ -8803,16 +8813,6 @@
 		)
 		(uuid "ff7da29a-d6c4-4cfa-aa83-67004d2d3164")
 	)
-	(wire
-		(pts
-			(xy 163.83 110.49) (xy 163.83 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffb38d25-fc85-4d6f-8752-c96c6d95c587")
-	)
 	(label "COL6"
 		(at 49.53 377.19 0)
 		(effects
@@ -8913,6 +8913,16 @@
 		)
 		(uuid "3580b82f-af25-4082-8dd9-3455f6096d0d")
 	)
+	(label "ROW0"
+		(at 49.53 349.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36f88333-695b-4908-85cf-1a262c8b40d9")
+	)
 	(label "ROW3"
 		(at 49.53 387.35 0)
 		(effects
@@ -8922,16 +8932,6 @@
 			(justify left bottom)
 		)
 		(uuid "3b4362a8-24ca-459f-8ca3-3e6b02487075")
-	)
-	(label "COL11"
-		(at 49.53 361.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "47f6d98b-628c-42c6-9dd6-200cd7ccb869")
 	)
 	(label "ROW2"
 		(at 27.94 83.82 0)
@@ -8983,16 +8983,6 @@
 		)
 		(uuid "6411a23b-9899-410e-ae50-044325a1294d")
 	)
-	(label "COL12"
-		(at 49.53 351.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "681f691b-59a8-4195-878c-0ddf4683364f")
-	)
 	(label "COL1"
 		(at 49.53 24.13 0)
 		(effects
@@ -9043,6 +9033,16 @@
 		)
 		(uuid "89d65ce3-145c-4fd4-b48b-797726758686")
 	)
+	(label "COL12"
+		(at 49.53 351.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9062e547-a081-468b-82e5-45b9e283210c")
+	)
 	(label "ROW2"
 		(at 49.53 384.81 0)
 		(effects
@@ -9052,6 +9052,16 @@
 			(justify left bottom)
 		)
 		(uuid "9405f079-7731-46c2-b929-037f828bba98")
+	)
+	(label "COL13"
+		(at 49.53 354.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "adcb3696-9962-44a5-9e53-db33e8f324a0")
 	)
 	(label "DataIn"
 		(at 49.53 359.41 0)
@@ -9102,26 +9112,6 @@
 			(justify right bottom)
 		)
 		(uuid "d7c7fd44-5b38-4232-9ece-1e7fb2f8358d")
-	)
-	(label "ROW0"
-		(at 49.53 349.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "da641a9c-7d5a-4cfb-b7b2-e298f7c7ec8a")
-	)
-	(label "COL13"
-		(at 49.53 354.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd6aadd9-e18b-428d-9463-283f70c631c5")
 	)
 	(label "COL2"
 		(at 49.53 367.03 0)
@@ -9212,6 +9202,16 @@
 			(justify right bottom)
 		)
 		(uuid "f9fe4aea-bb94-41d7-90be-e22aaaf206bf")
+	)
+	(label "COL11"
+		(at 49.53 361.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa493497-347c-40b6-b81d-51703d84631d")
 	)
 	(symbol
 		(lib_id "Diode:1N4148WS")
@@ -9691,7 +9691,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10223,7 +10223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11158,7 +11158,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -11247,7 +11247,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 203.2 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -11440,7 +11440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11607,7 +11607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -11658,110 +11658,6 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "D112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 163.83 115.57 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "10b6f354-2950-4879-aa05-349149469add")
-		(property "Reference" "D132"
-			(at 166.37 114.2999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 166.37 116.8399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 168.275 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 163.83 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 163.83 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 163.83 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 163.83 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "caf21bf0-37b6-44ba-af8e-67e78aac22a9")
-		)
-		(pin "1"
-			(uuid "60856825-74b2-4c5e-bfce-4d80a86b8a16")
-		)
-		(instances
-			(project "minikeeb"
-				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
-					(reference "D132")
 					(unit 1)
 				)
 			)
@@ -11955,7 +11851,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -12121,7 +12017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -12444,7 +12340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -12611,7 +12507,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -12858,7 +12754,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -12947,7 +12843,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -13140,7 +13036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -13333,7 +13229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 203.2 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -14720,7 +14616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -14967,7 +14863,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15160,7 +15056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -15211,86 +15107,6 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "D113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 158.75 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2c1dcbf8-f950-4d5e-9c64-ebdbcf4d0800")
-		(property "Reference" "SW66"
-			(at 158.75 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 158.75 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "chcoc:Kailh-PG1353-Solderable-Template"
-			(at 158.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 158.75 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cbf18a83-6d1c-413b-801c-bdeaa9dde383")
-		)
-		(pin "1"
-			(uuid "ba878e37-5efa-4915-afe2-b74d4e59a561")
-		)
-		(instances
-			(project "minikeeb"
-				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
-					(reference "SW66")
 					(unit 1)
 				)
 			)
@@ -16006,7 +15822,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16566,7 +16382,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17461,7 +17277,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -18838,7 +18654,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -19215,7 +19031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -20010,7 +19826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -20179,7 +19995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -20268,7 +20084,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -20592,7 +20408,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -21018,7 +20834,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -21486,6 +21302,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148WS")
+		(at 163.83 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a81ba24-35c5-4084-9800-3d00532ec8ea")
+		(property "Reference" "D132"
+			(at 166.37 114.2999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148WS"
+			(at 166.37 116.8399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 168.275 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+			(at 163.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+			(at 163.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 163.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 163.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1452ba1e-ccb1-49fe-b2b6-f3b15cfe6216")
+		)
+		(pin "1"
+			(uuid "f63e25a6-7a75-4402-8c6a-67b778f11cfe")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "D132")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 76.2 74.93 0)
 		(unit 1)
@@ -21598,7 +21518,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 203.2 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -22447,7 +22367,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22536,7 +22456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -22702,7 +22622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -23338,7 +23258,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -23663,7 +23583,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -24323,7 +24243,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24831,7 +24751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -24920,7 +24840,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -25190,7 +25110,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -25698,7 +25618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 203.2 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -25864,7 +25784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -26316,7 +26236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -26926,7 +26846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -27509,7 +27429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -28248,7 +28168,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -28441,7 +28361,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -28608,7 +28528,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -28697,7 +28617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -28786,7 +28706,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -28875,7 +28795,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -30637,7 +30557,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 203.2 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31508,7 +31428,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -31677,7 +31597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -31974,7 +31894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 95.25 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -32300,7 +32220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -32466,7 +32386,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -32819,7 +32739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 148.59 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -32908,7 +32828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -33074,7 +32994,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -33421,7 +33341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -33668,7 +33588,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 203.2 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -33835,7 +33755,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -36111,7 +36031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -36316,6 +36236,86 @@
 			(project "minikeeb"
 				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
 					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 158.75 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2b7da17-ac00-46ca-9f2c-9c8722e3845e")
+		(property "Reference" "SW66"
+			(at 158.75 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 158.75 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "chcoc:Kailh-PG1353-Solderable-Template"
+			(at 158.75 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 158.75 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2ab68733-59ec-4ce9-8c6d-aded373771d1")
+		)
+		(pin "1"
+			(uuid "8134cd07-e8e9-493e-b6be-ecc235967aaa")
+		)
+		(instances
+			(project "minikeeb"
+				(path "/68c66094-74b6-46d1-a809-3b9a15130d76"
+					(reference "SW66")
 					(unit 1)
 				)
 			)
@@ -36614,7 +36614,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -37093,7 +37093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 189.23 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -37444,7 +37444,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 38.1 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -37894,7 +37894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 83.82 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -38140,7 +38140,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "minikeeb:SK6812MINI-E_minikeeb"
 			(at 137.16 182.88 0)
 			(hide yes)
 			(show_name no)
