@@ -10,4 +10,7 @@ I love working outside my apartment but I hate using an Ipad keyboard so I decid
 - Chiron V2 Low Profile Switches
 - Pi Pico
 - LP Keycaps
-- Change Colors with
+- Change Colors with the button next to enter + alt + arrows
+- 3d printed Keycaps
+- tight Spacing
+- Shine Through LEDs
