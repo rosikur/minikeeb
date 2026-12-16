@@ -10,3 +10,6 @@
 **/*.kicad_pcb-bak
 **/*.kicad_sch-bak
 fp-info-cache
+
+# RMK build output
+/minikeeb/target/
