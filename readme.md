@@ -27,10 +27,16 @@ This is the link for the [keycap files](https://www.printables.com/model/940930-
 
 Making the Schematic was a bit tricky but I got trough it , especially the LEDs here is how it looks like:
 
-// TODO:: ADD PICTURE
+![alt text](https://cdn.hackclub.com/01a2860f-3380-7ceb-a49d-1d66100627f7/Screenshot%202026-12-17%20230016.jpeg)
+![alt text](https://cdn.hackclub.com/01a2860f-3475-791e-9924-19b16304c359/Screenshot%202026-12-17%20225856.jpeg)
+![alt text](https://cdn.hackclub.com/01a2860f-3556-7efe-a3c7-045e0a985ac1/Screenshot%202026-12-17%20225804.jpeg)
 
 Making the PCB was very disheartining and annoying especially because I had to do it TRICE at first I had wrong spacing 18x17 instead of 17x18 (Or the otherway) second I used the wrong Footprint and it finally worked the third time
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/rosikur/minikeeb/tree/main/pcb)
+
+# Firmware
+
+Firmware is made on rmk so yeah nothing to say more
 
 # Bill of Materials
 
@@ -47,3 +53,4 @@ Making the PCB was very disheartining and annoying especially because I had to d
 ## AI Usage
 
 Claude was used as Second eyes(pcb review) it found multiple Critical Issues which I am Thankful for.
+The Firmware was also coauthored by Claude (I aint doing 0.1 0.2 0.3) which is perfect for repetetive tasks
