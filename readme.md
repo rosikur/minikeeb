@@ -30,7 +30,7 @@ Making the Schematic was a bit tricky but I got trough it , especially the LEDs 
 // TODO:: ADD PICTURE
 
 Making the PCB was very disheartining and annoying especially because I had to do it TRICE at first I had wrong spacing 18x17 instead of 17x18 (Or the otherway) second I used the wrong Footprint and it finally worked the third time
-View the [PCB files on GitHub](https://github.com/rosikur/minikeeb/tree/main/pcb), or open [KiCanvas](https://kicanvas.org/) and load `minikeeb.kicad_pcb`.
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/rosikur/minikeeb/tree/main/pcb)
 
 # Bill of Materials
 
@@ -40,7 +40,7 @@ View the [PCB files on GitHub](https://github.com/rosikur/minikeeb/tree/main/pcb
 | SK6812 Mini E                    | one pack of 100 pcs |              $5.43 | [AliExpress](https://a.aliexpress.com/_EytUH3M)                                                                          | pretty                         |
 | Raspberry Pi Pico                | 2                   |              $8.46 | [AliExpress](https://a.aliexpress.com/_EuS2EFs)                                                                          | i love the one from vccgnd.vom |
 | 1N4148WS                         | ~70                 |             ~$5.00 | [TME](https://www.tme.eu/de/en/details/1n4148ws-dio/smd-universal-diodes/diotec-semiconductor/1n4148ws/)                 | no more bending                |
-| PCB                              | 5                   |             $60.00 | [PCB files](https://github.com/rosikur/minikeeb/tree/main/pcb)                                                           | kinda overpriced               |
+| PCB                              | 5                   |             $60.00 | [KiCanvas](https://kicanvas.org/?repo=https://github.com/rosikur/minikeeb/tree/main/pcb)                                 | kinda overpriced               |
 | 3D Filament                      | 1 kg (about 3 lbs)  |             $17.06 | [Amazon](https://www.amazon.de/eSUN-Transparent-verbesserter-Schlagz%C3%A4higkeit-Hitzebest%C3%A4ndigkeit/dp/B0H2YQ9KBB) | tres important                 |
 | **Total**                        |                     |        **$138.85** |                                                                                                                          |                                |
 
