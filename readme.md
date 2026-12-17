@@ -31,7 +31,7 @@ Making the Schematic was a bit tricky but I got trough it , especially the LEDs 
 
 Making the PCB was very disheartining and annoying especially because I had to do it TRICE at first I had wrong spacing 18x17 instead of 17x18 (Or the otherway) second I used the wrong Footprint and it finally worked the third time
 This is how the Schematic and PCB look on KiCanvas:
-[![View PCB](https://github.com/rosikur/minikeeb)](https://kicanvas.org/?repo=https://github.com/<OWNER>/<REPOSITORY>/tree/main/pcb)
+[![View PCB on KiCanvas](https://github.com/rosikur/minikeeb)](https://kicanvas.org/?repo=https://github.com/<OWNER>/<REPOSITORY>/tree/main/pcb)
 
 # Bill of Materials
 
