@@ -2,7 +2,7 @@
 
 # Note to the Reviewer
 
-I changed the bom to be in budget, there Firmware is alr there its in the minikeeb folder(becaause of some weird kmk thingy)the leds were changed to the sk6803 mini E which wasnt changed in the PCB and Schematic as its a Drop in replacement. As requested I added decoupling Capis and the Resistor on DIN was removed and a level shifter added H5 was also changed to the correct Footprint assembley will be by myself(No pcba no stencil) I didnt edit the vdd traces as i dont have time.
+I changed the bom to be in budget, there Firmware is alr there its in the minikeeb folder(becaause of some weird kmk thingy)the leds were changed to the sk6803 mini E which wasnt changed in the PCB and Schematic as its a Drop in replacement. As requested I added decoupling Capis and the Resistor on DIN was removed and a level shifter added H5 was also changed to the correct Footprint assembley will be by myself(No pcba no stencil) I didnt edit the vdd traces as i dont have time. Im aware the bom is still over budget but i will figure something out
 
 # Why
 
@@ -10,7 +10,7 @@ I love working outside my apartment but I hate using an Ipad keyboard so I decid
 
 # Features
 
-- SK6812 Mini E LEDs
+- SK6803 Mini E LEDs
 - Chiron V2 Low Profile Switches
 - Pi Pico
 - LP Keycaps
@@ -44,15 +44,21 @@ Firmware is made on rmk so yeah nothing to say more
 
 # Bill of Materials
 
-| Item Name                        | Quantity            | Price (Total, USD) | Link                                                                                                                     | Notes                          |
-| -------------------------------- | ------------------- | -----------------: | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------ |
-| Kailh Low Profile Brown Switches | one pack of 90 pcs  |             $42.90 | [AliExpress](https://a.aliexpress.com/_EyMYdIi)                                                                          | cool                           |
-| SK6812 Mini E                    | one pack of 100 pcs |              $5.43 | [AliExpress](https://a.aliexpress.com/_EytUH3M)                                                                          | pretty                         |
-| Raspberry Pi Pico                | 2                   |              $8.46 | [AliExpress](https://a.aliexpress.com/_EuS2EFs)                                                                          | i love the one from vccgnd.vom |
-| 1N4148WS                         | ~70                 |             ~$5.00 | [TME](https://www.tme.eu/de/en/details/1n4148ws-dio/smd-universal-diodes/diotec-semiconductor/1n4148ws/)                 | no more bending                |
-| PCB                              | 5                   |             $60.00 | [KiCanvas](https://kicanvas.org/?repo=https://github.com/rosikur/minikeeb/tree/main/pcb)                                 | kinda overpriced               |
-| 3D Filament                      | 1 kg (about 3 lbs)  |             $17.06 | [Amazon](https://www.amazon.de/eSUN-Transparent-verbesserter-Schlagz%C3%A4higkeit-Hitzebest%C3%A4ndigkeit/dp/B0H2YQ9KBB) | tres important                 |
-| **Total**                        |                     |        **$138.85** |                                                                                                                          |                                |
+| Item Name | Quantity | Price (Total, USD) | Link | Notes |
+| --- | ---: | ---: | --- | --- |
+| Kailh Low Profile Brown Switches | 1 pack | $38.71 | [AliExpress](https://a.aliexpress.com/_bMzXGOHW) | Choc V2 PG1353; verify it holds 66+ switches |
+| SK6803 MINI-E 3mA LEDs | 100 | $12.21 | [AliExpress](https://a.aliexpress.com/_bNFQ1j2c) | 66 needed; verify the pinout before assembly |
+| Raspberry Pi Pico | 1 | $4.23 | [AliExpress](https://a.aliexpress.com/_EuS2EFs) | Estimated as half of a two-board pack |
+| 1N4148WSTR-SMC SOD-323 Diodes | 100 | $3.35 | [TME](https://www.tme.eu/de/details/1n4148wstr-smc/universaldioden-smd/smc-diode-solutions/1n4148wstr/) | 66 needed; bought in TME order 36295657 |
+| 100 nF 0603 Capacitors | 100 | $2.21 | [TME](https://www.tme.eu/de/details/0603b104k500ct/) | Walsin 0603B104K500CT; 67 needed |
+| 10 uF 0603 X5R 6.3 V Capacitors | 20 | $0.80 | [TME](https://www.tme.eu/de/details/grm188r60j106ke47j/kondensatoren-mlcc-smd/murata/) | Murata GRM188R60J106KE47J; 1 needed |
+| 74AHCT1G125GV,125 Level Shifter | 5 | $0.62 | [TME](https://www.tme.eu/de/details/74ahct1g125gv_125/) | Nexperia SC74A; 1 needed; verify the pinout |
+| PCB | 5 | $17.60 | [KiCanvas](https://kicanvas.org/?repo=https://github.com/rosikur/minikeeb/tree/main/pcb) | JLCPCB, black, HASL, no PCBA; hand soldered |
+| 3D Filament | 1 kg | $17.06 | C3PB | Case and keycaps; check the per-gram price when reordering |
+| TME shipping | 1 shipment | $10.06 | | TME order 36295657 |
+| JLCPCB shipping | 1 shipment | $15.84 | | PCB order shipping |
+| Estimated import charges | 1 estimate | $12.32 | | Switches and LEDs |
+| **Total** | | **$135.01** | | |
 
 ## AI Usage
 
