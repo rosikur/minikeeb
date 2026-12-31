@@ -70,7 +70,20 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|285949059|89103058|d354da86-1c35-4729-ad50-d401154cb21e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_edge_clearance|325780000|23750000|ecf53e30-f894-4fcc-9724-7254d39e5573|43d98b37-ad72-423e-94a7-aa59f75cb461",
+          ""
+        ],
+        [
+          "silk_edge_clearance|334000000|23750000|ecf53e30-f894-4fcc-9724-7254d39e5573|4a83dd23-972f-47e8-9ce2-bae1b6ad7ce5",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -651,7 +664,7 @@
         "uuid": "68c66094-74b6-46d1-a809-3b9a15130d76"
       }
     ],
-    "used_designators": "D132-133,H5,SW66-67",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

@@ -1,8 +1,16 @@
 Item Name , Qty, Price(Total) USD, Link,Notes
-Kailh Low Profile Brown Switches,one pack a 90 PCS,42.90,https://a.aliexpress.com/_EyMYdIi,cool
-Sk6812 Mini E,one pack a 100pcs,5.43,https://a.aliexpress.com/_EytUH3M,pretty
-Raspberry Pi Pico ,2,8.46,https://a.aliexpress.com/_EuS2EFs,i love the one from vccgnd.vom
-1N4148WS,~70,~5,https://www.tme.eu/de/en/details/1n4148ws-dio/smd-universal-diodes/diotec-semiconductor/1n4148ws/,no more bending
-PCB,5,60,ss,kinda overpriced
-3D Filament,1Kg (about 3lbs),17.06,https://www.amazon.de/eSUN-Transparent-verbesserter-Schlagz%C3%A4higkeit-Hitzebest%C3%A4ndigkeit/dp/B0H2YQ9KBB,tres important
-total,,138.85,,
+"Kailh Low Profile Brown Switches (ordered, Choc V2 PG1353 to verify)",1 pack (verify it holds 66+),38.71,https://a.aliexpress.com/_bMzXGOHW,VAT included; import charges shown separately; must be PG1353 (Choc V2)
+"SK6803 MINI-E 3mA (Wushi Optoelectronics, ordered)",100 pcs,12.21,https://a.aliexpress.com/_bNFQ1j2c,66 needed; pinout unverified (datasheet pin table and application circuit disagree); test before building
+Raspberry Pi Pico,1,4.23,https://a.aliexpress.com/_EuS2EFs,estimated as half of 2; check single price
+"1N4148WSTR-SMC (SMC Diode Solutions), SOD-323",100,3.13 EUR,https://www.tme.eu/de/details/1n4148wstr-smc/universaldioden-smd/smc-diode-solutions/1n4148wstr/,100 bought in TME order 36295657; 66 needed
+"Capacitor 100nF 0603 (Walsin 0603B104K500CT, TME)",100,2.07 EUR,https://www.tme.eu/de/details/0603b104k500ct/,100 bought in TME order 36295657; 67 needed; TME shipping 9.40 EUR shared across order
+"Capacitor 10uF 0603 X5R 6.3V (Murata GRM188R60J106KE47J, TME)",20,0.75 EUR,https://www.tme.eu/de/details/grm188r60j106ke47j/kondensatoren-mlcc-smd/murata/,20 bought in TME order 36295657; 1 needed
+"74AHCT1G125GV,125 (Nexperia, SC74A)",1,0.58 EUR,https://www.tme.eu/de/details/74ahct1g125gv_125/,SC74A; 5 bought in TME order 36295657; 1 needed; check pinout
+PCB,5,17.60,,"JLCPCB gerbers (2)_Y9, 5 pcs, black, HASL; no PCBA, hand soldered; shipping separate"
+3D Filament (from C3PB),"1 kg spool (old price, check C3PB per-gram price)",17.06,,case + keycaps: grams from slicer x price per kg / 1000
+JLCPCB shipping (PCB order),,15.84,,0.61 kg; charged on the PCB order only
+Estimated import charges (switches and LEDs),,12.32,,estimated by AliExpress; included in order total
+"Known subtotal (excl. import, filament, shipping, TBD items)",,72.75,,
+"TOTAL (USD items incl. import, PCB shipping, filament)",,117.97,,excludes TME order; filament is the old 1 kg price
+"TME order (EUR, incl. shipping)",,15.93 EUR,,order 36295657
+"Estimated grand total (1 EUR = 1.10 USD assumed, check rate)",,135.49,,over the $125 cap
