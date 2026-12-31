@@ -1,5 +1,9 @@
 ## Minikeeb
 
+# Note to the Reviewer
+
+I changed the bom to be in budget, there Firmware is alr there its in the minikeeb folder(becaause of some weird kmk thingy)the leds were changed to the sk6803 mini E which wasnt changed in the PCB and Schematic as its a Drop in replacement. As requested I added decoupling Capis and the Resistor on DIN was removed and a level shifter added H5 was also changed to the correct Footprint assembley will be by myself(No pcba no stencil) I didnt edit the vdd traces as i dont have time.
+
 # Why
 
 I love working outside my apartment but I hate using an Ipad keyboard so I decided I will be making my Own keyboard which the name implies will be mini off we go!
